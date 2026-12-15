@@ -5,7 +5,7 @@
 
 Análise dos registros de vendas e dos relatos do público do Festival Ilha do Som, em São Luís (MA), para investigar problemas operacionais nos pontos de alimentação e identificar períodos em que as reclamações coincidiram com quedas nas vendas.
 
-Equipe Ohms - Matheus Macário Sousa, Ana de Kassia da Silva Soares, Maria Eduarda de Sousa do Nascimento, Tiago Cardoso Ferreira, Ruan Henrique Coelho e Dayane Baima Cruz.
+> Equipe Ohms - Matheus Macário Sousa, Ana de Kassia da Silva Soares, Maria Eduarda de Sousa do Nascimento, Tiago Cardoso Ferreira, Ruan Henrique Coelho e Dayane Baima Cruz.
 ---
 
 ## 📌 Contexto
@@ -75,7 +75,7 @@ Foram elaborados dois mapas de calor para facilitar a comparação dos indicador
 - **Vendas (R$):** valor vendido por ponto de venda e faixa horária.
 - **Relatos de problema:** quantidade de relatos classificados como Fila, Estoque ou Pagamento nos mesmos locais e períodos.
 
-![Mapas de calor de vendas e relatos de problema](imagens/mapas_de_calor.png)
+![Mapas de calor de vendas e relatos de problema](Mapas.jpeg)
 
 *Os mapas consolidam os dados dos dois dias do festival.*
 
@@ -83,9 +83,7 @@ Foram elaborados dois mapas de calor para facilitar a comparação dos indicador
 
 A variação percentual foi calculada comparando o valor vendido em cada faixa com o valor da faixa imediatamente anterior, no mesmo ponto de venda:
 
-\[
-\text{Variação (\%)} = \left(\frac{\text{Venda atual}}{\text{Venda anterior}} - 1\right) \times 100
-\]
+**Variação (%) = [(Venda atual − Venda anterior) / Venda anterior] × 100**
 
 Para a primeira faixa (16h–18h), não existe faixa anterior para comparação.
 
@@ -143,7 +141,7 @@ Foram identificados **49 autores distintos para 49 relatos**. Cada autor aparece
 
 O gráfico soma os valores vendidos nos quatro pontos de venda, considerando os dois dias do festival (14 e 15/11/2026).
 
-![Gráfico de vendas totais por faixa horária](imagens/vendas_por_faixa_horaria.png)
+![Gráfico de vendas totais por faixa horária](vendas_por_faixa_horaria.png)
 
 O maior volume ocorreu entre **20h e 22h**, com **R$ 76.324,11**. Na faixa seguinte, de 22h a 00h, o total foi de **R$ 59.314,36**, uma redução de **22,3%** em relação ao pico anterior. Esse gráfico apresenta o comportamento agregado dos quatro pontos de venda; por isso, complementa, mas não substitui, a comparação por setor usada para encontrar o ponto crítico.
 
@@ -151,7 +149,7 @@ O maior volume ocorreu entre **20h e 22h**, com **R$ 76.324,11**. Na faixa segui
 
 Para avaliar a associação entre reclamações e desempenho, foi calculada a correlação de Pearson entre a quantidade de relatos de problema e a variação percentual das vendas em relação à faixa anterior, considerando os **12 cruzamentos com comparação válida** (quatro pontos de venda e três transições horárias por ponto).
 
-![Gráfico de correlação entre relatos e variação das vendas](imagens/correlacao_relatos_variacao.png)
+![Gráfico de correlação entre relatos e variação das vendas](correlacao_relatos_variacao.png)
 
 O coeficiente encontrado foi **r = -0,35**, indicando uma associação inversa de intensidade fraca a moderada: em geral, mais relatos estiveram associados a uma variação menos favorável nas vendas. Considerando somente os **5 cruzamentos em que houve queda efetiva**, a correlação entre quantidade de relatos e magnitude da queda foi **r = 0,19**, uma associação fraca.
 
@@ -164,8 +162,3 @@ A análise identificou a Praça de Alimentação, entre 20h e 22h, como o princi
 Os resultados indicam que a disponibilidade de produtos merece atenção prioritária, acompanhada de melhorias no fluxo de pagamento e atendimento. O cruzamento de dados operacionais e feedbacks mostrou-se útil para localizar períodos e setores que exigem investigação e ação gerencial.
 
 > **Limitação da análise:** a queda de vendas e a concentração de reclamações no mesmo local e período indicam uma associação entre os fenômenos, mas não comprovam, isoladamente, que esses problemas expliquem todo o prejuízo operacional estimado em 25%. Para medir a parcela do prejuízo atribuível a cada causa, seriam necessários dados adicionais de custos, margem, estoque e desistências de compra.
-
----
-
-**Desafio 03 — O Mistério do Festival Ilha do Som**  
-Projeto colaborativo das trilhas de Ciência de Dados e Automação.
